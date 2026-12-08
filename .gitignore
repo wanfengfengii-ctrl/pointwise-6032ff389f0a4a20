@@ -15,3 +15,12 @@ credentials.json
 *token*.json
 *.pem
 *.key
+*.p12
+.pointwise-run/
+pw-verify-*/
+pw-demo-*/
+crash-*/
+scenario8-*/
+contract-*/
+concurrency-*/
+compact-latency-*/
